@@ -1,0 +1,37 @@
+.nav {
+    background-color: rgb(8, 7, 7);
+    width:1350px;
+    height: 80px;
+    position: fixed;
+    overflow: hidden;
+    z-index: 999 !important;
+    /* border-radius: 10px; */
+}
+.search{
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(157, 40, 252, 0.192);
+    color: white;
+}
+.search::placeholder{
+    color: white;
+}
+.search:focus{
+    background-color: rgba(157, 40, 252, 0.192);
+    color: white;
+}
+.log{
+    margin-top: 20px;
+}
+.icon{
+    margin-left: 20px;
+    border-radius: 25%;
+}
+.icon1{
+    margin-left: 20px;
+    margin-top:20px;
+}

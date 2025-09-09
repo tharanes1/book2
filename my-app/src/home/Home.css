@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+.image img{
+    /* background-color: aqua; */
+    /* margin-left: 10px; */
+    margin-top: 80px;
+    height: 600px;
+    width: 1350px;
+}
+.gen h1{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.gen h1:hover{
+    color: blueviolet;
+}
+.gene{
+    margin-top: 50px;
+    margin-left: 30px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+.exp button{
+    border: none;
+    height: 40px;
+    width: 140px;
+    margin-top: 40px;
+    border-radius: 5px;
+    margin-left: 605px;
+    background-color:rgba(157, 40, 252, 0.192);
+    color: white;
+}
+.exp button:hover{
+    box-shadow: 0 0 10px 3px  rgb(153, 0, 255);
+    transition: .5s ease-in-out;
+    cursor:pointer;
+    /* background-color: rgb(40, 0, 73); */
+    /* color: rgba(157, 40, 252, 0.295); */
+}

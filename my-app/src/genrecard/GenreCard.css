@@ -1,0 +1,20 @@
+.card{
+    background: linear-gradient(rgba(157, 40, 252, 0.295),rgb(0, 0, 0));
+    height: 200px;
+    width: 200px;
+    /* box-shadow: 0px 0px 0px rgba(255, 255, 255, 0.54); */
+    border: none;
+}
+.card p{
+    display: flex;
+    margin-top: 80px;
+    /* align-items: center; */
+    justify-content: center;
+    color: aliceblue;
+}
+ .card:hover{
+    /* box-shadow: 0 0 10px 3px rgb(153, 0, 255);
+    transition: .5s ease-in-out;
+    cursor: pointer; */
+    background-color:  rgba(153, 0, 255, 0.658);
+ }  
